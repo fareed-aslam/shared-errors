@@ -1,0 +1,16 @@
+damage,model,error_pct
+clean,logistic,3.333333
+clean,rbf_svm,1.111111
+clean,knn,1.296296
+clean,trees,2.222222
+clean,mlp,5.185185
+columns,logistic,41.148148
+columns,rbf_svm,39.148148
+columns,knn,43.259259
+columns,trees,34.555556
+columns,mlp,43.518519
+rows,logistic,41.703704
+rows,rbf_svm,33.814815
+rows,knn,23.666667
+rows,trees,27.222222
+rows,mlp,48.037037

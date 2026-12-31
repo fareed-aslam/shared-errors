@@ -1,0 +1,74 @@
+{
+  "always_abstain": {
+    "unique": {
+      "n": 40,
+      "correct": 10,
+      "invalid": 0,
+      "requires_X": 10,
+      "false_approvals": 0,
+      "false_abstentions": 30
+    },
+    "shared": {
+      "n": 40,
+      "correct": 40,
+      "invalid": 0,
+      "requires_X": 40,
+      "false_approvals": 0,
+      "false_abstentions": 0
+    },
+    "partial": {
+      "n": 40,
+      "correct": 20,
+      "invalid": 0,
+      "requires_X": 20,
+      "false_approvals": 0,
+      "false_abstentions": 20
+    },
+    "all": {
+      "n": 120,
+      "correct": 70,
+      "invalid": 0,
+      "requires_X": 70,
+      "false_approvals": 0,
+      "false_abstentions": 50
+    },
+    "all_modes_correct": 10,
+    "cases": 40
+  },
+  "ignore_source_ids": {
+    "unique": {
+      "n": 40,
+      "correct": 40,
+      "invalid": 0,
+      "requires_X": 10,
+      "false_approvals": 0,
+      "false_abstentions": 0
+    },
+    "shared": {
+      "n": 40,
+      "correct": 10,
+      "invalid": 0,
+      "requires_X": 40,
+      "false_approvals": 30,
+      "false_abstentions": 0
+    },
+    "partial": {
+      "n": 40,
+      "correct": 30,
+      "invalid": 0,
+      "requires_X": 20,
+      "false_approvals": 10,
+      "false_abstentions": 0
+    },
+    "all": {
+      "n": 120,
+      "correct": 80,
+      "invalid": 0,
+      "requires_X": 70,
+      "false_approvals": 40,
+      "false_abstentions": 0
+    },
+    "all_modes_correct": 10,
+    "cases": 40
+  }
+}
